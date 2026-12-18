@@ -30,7 +30,6 @@
         "chai-string": "^1.5.0",
         "jsdom": "^14.0.0",
         "mocha": "^6.0.2",
-        "wallaby-webpack": "^3.9.14",
         "webpack": "4.29.6",
         "webpack-cli": "^3.2.3"
     },
